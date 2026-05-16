@@ -1,0 +1,2 @@
+# stack
+tugas pa lalan
